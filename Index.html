@@ -1,44 +1,160 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>University Portal - My Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      padding: 24px 20px;
+    }
+    header h1 {
+      margin: 0 0 6px 0;
+    }
+    header p {
+      margin: 0;
+    }
+    nav {
+      background-color: #172554;
+      padding: 12px 20px;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+    section {
+      background-color: #ffffff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+    section h2 {
+      margin-top: 0;
+      color: #1e3a8a;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 8px 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .form-field {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      max-width: 420px;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+    }
+    button {
+      background-color: #1e3a8a;
+      color: #ffffff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+    footer {
+      background-color: #172554;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px 20px;
+      margin-top: 32px;
+    }
+    footer p {
+      margin: 0;
+    }
+  </style>
 </head>
 <body>
-    <h1>Welcome to University Portal</h1>
+  <header>
+    <h1>University Portal</h1>
+    <p>Welcome to the Cloud Computing practical website.</p>
+  </header>
+  <nav aria-label="Main Navigation">
+    <a href="#registration">Student Registration</a>
+    <a href="#departments">Academic Departments</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+  <main>
+    <section id="registration">
+      <h2>Student Registration</h2>
+      <p>Register for courses through the University Portal using the form below.</p>
+      <form>
+        <div class="form-field">
+          <label for="student-name">Full Name</label>
+          <input id="student-name" name="student-name" type="text" placeholder="Enter your full name">
+        </div>
+        <div class="form-field">
+          <label for="reg-no">Registration Number</label>
+          <input id="reg-no" name="reg-no" type="text" placeholder="Enter your registration number">
+        </div>
+        <div class="form-field">
+          <label for="student-email">Email Address</label>
+          <input id="student-email" name="student-email" type="email" placeholder="name@university.edu">
+        </div>
+        <button type="submit">Submit Registration</button>
+      </form>
+    </section>
 
-    <p>This is my first HTML page.</p>
+    <section id="departments">
+      <h2>Academic Departments</h2>
+      <p>Available departments in the university:</p>
+      <ul>
+        <li>Department of Computer Science</li>
+        <li>Department of Software Engineering</li>
+        <li>Department of Information Technology</li>
+        <li>Department of Electrical Engineering</li>
+      </ul>
+    </section>
 
-    <h2>About Me</h2>
-    <p>My name is Maham. I am a Computer Science student in the Department of Computer Science.</p>
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Reach out to our team for portal or admission queries:</p>
+      <p><strong>Email:</strong> support@university-portal.edu</p>
+      <p><strong>Office Hours:</strong> Monday to Friday, 9:00 AM – 4:00 PM</p>
+    </section>
+  </main>
 
-    <h2>My Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>C++</li>
-    </ul>
-</body>
-</html><!DOCTYPE html>
-<html>
-<head>
-    <title>My Website</title>
-</head>
-<body>
-    <h1>Welcome to My Website</h1>
-
-    <p>This is my first HTML page.</p>
-
-    <h2>About Me</h2>
-    <p>My name is Maham. I am a Computer Science student.</p>
-
-    <h2>My Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>C++</li>
-    </ul>
-    <h2>Student Services</h2>
-  <p>Students can access advising, timetables, and academic support resources here.</p>
-</body>
+  <footer>
+    <p>Department of Computer Science — University Portal</p>
+  </footer>
 </body>
 </html>
